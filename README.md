@@ -1,5 +1,6 @@
-# 14-computer-vision
+# 15-RNN
 
 IPYNB notebooks for UT Data Science (14주차)
 
-14장 - 합성곱 신경망을 사용한 컴퓨터 비전
+15장) RNN과 CNN을 사용한 시퀀스 처리
+16장) RNN과 어텐션을 사용한 자연어 처리
